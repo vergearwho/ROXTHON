@@ -1,5 +1,17 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "category": "characters",
+  "rosterSlots": [
+    { "slot": 1, "status": "unassigned", "characterId": null, "displayName": null },
+    { "slot": 2, "status": "unassigned", "characterId": null, "displayName": null },
+    { "slot": 3, "status": "unassigned", "characterId": null, "displayName": null },
+    { "slot": 4, "status": "unassigned", "characterId": null, "displayName": null },
+    { "slot": 5, "status": "unassigned", "characterId": null, "displayName": null },
+    { "slot": 6, "status": "unassigned", "characterId": null, "displayName": null },
+    { "slot": 7, "status": "unassigned", "characterId": null, "displayName": null },
+    { "slot": 8, "status": "unassigned", "characterId": null, "displayName": null },
+    { "slot": 9, "status": "unassigned", "characterId": null, "displayName": null },
+    { "slot": 10, "status": "unassigned", "characterId": null, "displayName": null }
+  ],
   "entries": []
 }

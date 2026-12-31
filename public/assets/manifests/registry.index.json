@@ -1,0 +1,137 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-31T15:03:09.287Z",
+  "manifests": {
+    "characters": {
+      "path": "/assets/manifests/characters.manifest.json",
+      "entryCount": 0,
+      "statusCounts": {
+        "planned": 0,
+        "approved": 0,
+        "acquiring": 0,
+        "downloaded": 0,
+        "validated": 0,
+        "rejected": 0,
+        "deprecated": 0
+      }
+    },
+    "animations": {
+      "path": "/assets/manifests/animations.manifest.json",
+      "entryCount": 0,
+      "statusCounts": {
+        "planned": 0,
+        "approved": 0,
+        "acquiring": 0,
+        "downloaded": 0,
+        "validated": 0,
+        "rejected": 0,
+        "deprecated": 0
+      }
+    },
+    "stages": {
+      "path": "/assets/manifests/stages.manifest.json",
+      "entryCount": 0,
+      "statusCounts": {
+        "planned": 0,
+        "approved": 0,
+        "acquiring": 0,
+        "downloaded": 0,
+        "validated": 0,
+        "rejected": 0,
+        "deprecated": 0
+      }
+    },
+    "textures": {
+      "path": "/assets/manifests/textures.manifest.json",
+      "entryCount": 0,
+      "statusCounts": {
+        "planned": 0,
+        "approved": 0,
+        "acquiring": 0,
+        "downloaded": 0,
+        "validated": 0,
+        "rejected": 0,
+        "deprecated": 0
+      }
+    },
+    "audio": {
+      "path": "/assets/manifests/audio.manifest.json",
+      "entryCount": 0,
+      "statusCounts": {
+        "planned": 0,
+        "approved": 0,
+        "acquiring": 0,
+        "downloaded": 0,
+        "validated": 0,
+        "rejected": 0,
+        "deprecated": 0
+      }
+    },
+    "effects": {
+      "path": "/assets/manifests/effects.manifest.json",
+      "entryCount": 0,
+      "statusCounts": {
+        "planned": 0,
+        "approved": 0,
+        "acquiring": 0,
+        "downloaded": 0,
+        "validated": 0,
+        "rejected": 0,
+        "deprecated": 0
+      }
+    },
+    "ui": {
+      "path": "/assets/manifests/ui.manifest.json",
+      "entryCount": 0,
+      "statusCounts": {
+        "planned": 0,
+        "approved": 0,
+        "acquiring": 0,
+        "downloaded": 0,
+        "validated": 0,
+        "rejected": 0,
+        "deprecated": 0
+      }
+    }
+  },
+  "rosterSummary": {
+    "totalSlots": 10,
+    "assignedSlots": 0,
+    "unassignedSlots": 10
+  },
+  "idIndex": {},
+  "checksumIndex": {},
+  "dedupeKeyIndex": {},
+  "sizeSummary": {
+    "totalBytes": 0,
+    "byCategoryBytes": {
+      "characters": 0,
+      "animations": 0,
+      "stages": 0,
+      "textures": 0,
+      "audio": 0,
+      "effects": 0,
+      "ui": 0
+    }
+  },
+  "budgetPolicy": {
+    "enforced": false,
+    "note": "Advisory placeholder only. Do not enforce hard asset limits until approved character models and target mobile/desktop hardware benchmarks are reviewed.",
+    "profiles": {
+      "desktop": {
+        "maxCharacterGlbBytes": null,
+        "maxCharacterTriangles": null,
+        "maxTextureResolution": null,
+        "maxStageBytes": null,
+        "maxAudioPreloadBytes": null
+      },
+      "mobile": {
+        "maxCharacterGlbBytes": null,
+        "maxCharacterTriangles": null,
+        "maxTextureResolution": null,
+        "maxStageBytes": null,
+        "maxAudioPreloadBytes": null
+      }
+    }
+  }
+}

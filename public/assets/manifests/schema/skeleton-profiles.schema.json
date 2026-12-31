@@ -1,0 +1,73 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://roxthon.local/schemas/v2/skeleton-profiles.schema.json",
+  "title": "ROXTHON Skeleton Profiles (v2)",
+  "type": "object",
+  "properties": {
+    "schemaVersion": {
+      "type": "number",
+      "const": 2
+    },
+    "profiles": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "profileId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "label": {
+            "type": "string",
+            "minLength": 1
+          },
+          "rootBone": {
+            "type": "string",
+            "minLength": 1
+          },
+          "requiredBones": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "optionalBones": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "bindPose": {
+            "type": "string",
+            "enum": [
+              "t-pose",
+              "a-pose",
+              "other"
+            ]
+          },
+          "sourceNote": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "profileId",
+          "label",
+          "rootBone",
+          "requiredBones",
+          "optionalBones",
+          "bindPose",
+          "sourceNote"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "schemaVersion",
+    "profiles"
+  ],
+  "additionalProperties": false
+}

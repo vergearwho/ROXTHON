@@ -39,7 +39,13 @@ export default tseslint.config(
     },
   },
   {
-    files: ['server.js', 'eslint.config.js', '*.config.ts', 'tests/**/*.ts'],
+    files: [
+      'server.js',
+      'eslint.config.js',
+      'scripts/**/*.mjs',
+      '*.config.ts',
+      'tests/**/*.ts',
+    ],
     languageOptions: {
       ecmaVersion: 2022,
       globals: {

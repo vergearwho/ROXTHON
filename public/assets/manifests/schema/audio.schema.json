@@ -1,18 +1,12 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://roxthon.local/schemas/audio.schema.json",
-  "title": "ROXTHON Audio Manifest",
+  "$id": "https://roxthon.local/schemas/v2/audio.schema.json",
+  "title": "ROXTHON Audio Manifest (v2)",
   "type": "object",
-  "additionalProperties": false,
-  "required": [
-    "schemaVersion",
-    "category",
-    "entries"
-  ],
   "properties": {
     "schemaVersion": {
-      "type": "integer",
-      "const": 1
+      "type": "number",
+      "const": 2
     },
     "category": {
       "type": "string",
@@ -22,13 +16,6 @@
       "type": "array",
       "items": {
         "type": "object",
-        "additionalProperties": false,
-        "required": [
-          "id",
-          "name",
-          "path",
-          "format"
-        ],
         "properties": {
           "id": {
             "type": "string",
@@ -37,6 +24,10 @@
           "name": {
             "type": "string",
             "minLength": 1
+          },
+          "category": {
+            "type": "string",
+            "const": "audio"
           },
           "path": {
             "type": "string",
@@ -56,12 +47,327 @@
               "type": "string"
             }
           },
-          "license": {
-            "type": "string"
-          },
           "sha256": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^[a-fA-F0-9]{64}$"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "fileSizeBytes": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 9007199254740991
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "dedupeKey": {
             "type": "string",
-            "pattern": "^[a-fA-F0-9]{64}$"
+            "minLength": 1
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "planned",
+              "approved",
+              "acquiring",
+              "downloaded",
+              "validated",
+              "rejected",
+              "deprecated"
+            ]
+          },
+          "source": {
+            "type": "object",
+            "properties": {
+              "kind": {
+                "type": "string",
+                "enum": [
+                  "local",
+                  "external",
+                  "commissioned"
+                ]
+              },
+              "provider": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "originRef": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "externalId": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "acquiredAt": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              }
+            },
+            "required": [
+              "kind",
+              "provider",
+              "originRef",
+              "externalId",
+              "acquiredAt"
+            ],
+            "additionalProperties": false
+          },
+          "verification": {
+            "type": "object",
+            "properties": {
+              "verifiedAt": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "verifiedBy": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "checks": {
+                "type": "object",
+                "properties": {
+                  "fileIntegrity": {
+                    "type": "string",
+                    "enum": [
+                      "pending",
+                      "pass",
+                      "fail",
+                      "n/a"
+                    ]
+                  },
+                  "glbLoad": {
+                    "type": "string",
+                    "enum": [
+                      "pending",
+                      "pass",
+                      "fail",
+                      "n/a"
+                    ]
+                  },
+                  "skeletonCompatibility": {
+                    "type": "string",
+                    "enum": [
+                      "pending",
+                      "pass",
+                      "fail",
+                      "n/a"
+                    ]
+                  },
+                  "animationAvailability": {
+                    "type": "string",
+                    "enum": [
+                      "pending",
+                      "pass",
+                      "fail",
+                      "n/a"
+                    ]
+                  },
+                  "textureReferences": {
+                    "type": "string",
+                    "enum": [
+                      "pending",
+                      "pass",
+                      "fail",
+                      "n/a"
+                    ]
+                  },
+                  "sizeBudget": {
+                    "type": "string",
+                    "enum": [
+                      "pending",
+                      "pass",
+                      "fail",
+                      "n/a"
+                    ]
+                  },
+                  "licenseRecord": {
+                    "type": "string",
+                    "enum": [
+                      "pending",
+                      "pass",
+                      "fail",
+                      "n/a"
+                    ]
+                  }
+                },
+                "required": [
+                  "fileIntegrity",
+                  "glbLoad",
+                  "skeletonCompatibility",
+                  "animationAvailability",
+                  "textureReferences",
+                  "sizeBudget",
+                  "licenseRecord"
+                ],
+                "additionalProperties": false
+              },
+              "notes": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            },
+            "required": [
+              "verifiedAt",
+              "verifiedBy",
+              "checks",
+              "notes"
+            ],
+            "additionalProperties": false
+          },
+          "attribution": {
+            "type": "object",
+            "properties": {
+              "licenseId": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "author": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "copyrightNotice": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "commercialUseAllowed": {
+                "type": [
+                  "boolean",
+                  "null"
+                ]
+              },
+              "modificationsAllowed": {
+                "type": [
+                  "boolean",
+                  "null"
+                ]
+              },
+              "attributionRequired": {
+                "type": [
+                  "boolean",
+                  "null"
+                ]
+              },
+              "attributionText": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "licenseDocumentPath": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              }
+            },
+            "required": [
+              "licenseId",
+              "author",
+              "copyrightNotice",
+              "commercialUseAllowed",
+              "modificationsAllowed",
+              "attributionRequired",
+              "attributionText",
+              "licenseDocumentPath"
+            ],
+            "additionalProperties": false
+          },
+          "audioKind": {
+            "type": "string",
+            "enum": [
+              "ui",
+              "music",
+              "ambience",
+              "sfx_impact",
+              "sfx_special",
+              "voice"
+            ]
           },
           "bus": {
             "type": "string",
@@ -73,12 +379,9 @@
               "voice"
             ]
           },
-          "loop": {
-            "type": "boolean"
-          },
           "formats": {
-            "type": "array",
             "minItems": 1,
+            "type": "array",
             "items": {
               "type": "string",
               "enum": [
@@ -89,9 +392,86 @@
                 "wav"
               ]
             }
+          },
+          "durationSeconds": {
+            "anyOf": [
+              {
+                "type": "number",
+                "exclusiveMinimum": 0
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "sampleRateHz": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "exclusiveMinimum": 0,
+                "maximum": 9007199254740991
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "channels": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 8
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "loop": {
+            "type": "boolean"
+          },
+          "preloadPolicy": {
+            "type": "string",
+            "enum": [
+              "eager",
+              "lazy",
+              "stream"
+            ]
           }
-        }
+        },
+        "required": [
+          "id",
+          "name",
+          "category",
+          "path",
+          "format",
+          "version",
+          "tags",
+          "sha256",
+          "fileSizeBytes",
+          "dedupeKey",
+          "status",
+          "source",
+          "verification",
+          "attribution",
+          "audioKind",
+          "bus",
+          "formats",
+          "durationSeconds",
+          "sampleRateHz",
+          "channels",
+          "loop",
+          "preloadPolicy"
+        ],
+        "additionalProperties": false
       }
     }
-  }
+  },
+  "required": [
+    "schemaVersion",
+    "category",
+    "entries"
+  ],
+  "additionalProperties": false
 }

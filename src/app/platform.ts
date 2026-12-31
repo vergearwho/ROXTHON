@@ -1,48 +1,76 @@
 export type DeviceClass = 'desktop' | 'mobile' | 'tablet';
 
-export interface PlatformProfile {
+export interface WebGL2Capabilities {
+  readonly webgl2Supported: boolean;
+  readonly isSoftwareGl: boolean;
+}
+
+export interface PlatformProfile extends WebGL2Capabilities {
   readonly deviceClass: DeviceClass;
   readonly isTouchCapable: boolean;
   readonly isIOS: boolean;
   readonly isAndroid: boolean;
-  readonly isSoftwareGl: boolean;
   readonly devicePixelRatio: number;
-  readonly webgl2Supported: boolean;
 }
 
 const SOFTWARE_GL_PATTERN =
   /SwiftShader|llvmpipe|softpipe|Software|Basic Render/i;
 
-export function detectSoftwareGl(): boolean {
+export function isSoftwareGlRenderer(renderer: string): boolean {
+  return SOFTWARE_GL_PATTERN.test(renderer);
+}
+
+/**
+ * Performs a single temporary WebGL2 probe to determine both WebGL2 support
+ * and whether rendering is backed by a software rasterizer.
+ */
+export function probeWebGL2Capabilities(): WebGL2Capabilities {
   if (typeof document === 'undefined') {
-    return false;
+    return {
+      webgl2Supported: false,
+      isSoftwareGl: false,
+    };
   }
-  const canvas = document.createElement('canvas');
-  const gl = canvas.getContext('webgl2');
-  if (!gl) {
-    return true;
-  }
+
+  let gl: WebGL2RenderingContext | null = null;
   try {
+    const canvas = document.createElement('canvas');
+    gl = canvas.getContext('webgl2');
+    if (!gl) {
+      return {
+        webgl2Supported: false,
+        isSoftwareGl: true,
+      };
+    }
+
     const ext = gl.getExtension('WEBGL_debug_renderer_info');
     const param = ext ? ext.UNMASKED_RENDERER_WEBGL : gl.RENDERER;
-    const renderer = String(gl.getParameter(param));
-    return SOFTWARE_GL_PATTERN.test(renderer);
+    const renderer = String(gl.getParameter(param) ?? '');
+
+    return {
+      webgl2Supported: true,
+      isSoftwareGl: isSoftwareGlRenderer(renderer),
+    };
+  } catch {
+    return {
+      webgl2Supported: false,
+      isSoftwareGl: true,
+    };
   } finally {
-    gl.getExtension('WEBGL_lose_context')?.loseContext();
+    gl?.getExtension('WEBGL_lose_context')?.loseContext();
   }
 }
 
-export function detectWebGL2Support(): boolean {
+export function detectSoftwareGl(): boolean {
+  const { webgl2Supported, isSoftwareGl } = probeWebGL2Capabilities();
   if (typeof document === 'undefined') {
     return false;
   }
-  const canvas = document.createElement('canvas');
-  const gl = canvas.getContext('webgl2');
-  if (!gl) {
-    return false;
-  }
-  gl.getExtension('WEBGL_lose_context')?.loseContext();
-  return true;
+  return webgl2Supported ? isSoftwareGl : true;
+}
+
+export function detectWebGL2Support(): boolean {
+  return probeWebGL2Capabilities().webgl2Supported;
 }
 
 export function detectPlatformProfile(): PlatformProfile {
@@ -72,8 +100,7 @@ export function detectPlatformProfile(): PlatformProfile {
     deviceClass = minDim >= 700 ? 'tablet' : 'mobile';
   }
 
-  const webgl2Supported = detectWebGL2Support();
-  const isSoftwareGl = webgl2Supported ? detectSoftwareGl() : true;
+  const { webgl2Supported, isSoftwareGl } = probeWebGL2Capabilities();
 
   return {
     deviceClass,

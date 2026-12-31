@@ -50,12 +50,16 @@ npm run start
 ## Verification & Testing
 
 ```bash
-npm run typecheck   # Strict TypeScript check across app & config projects
-npm run lint        # ESLint flat config across source, tests, and config files
-npm run test        # Vitest unit tests (tests/unit/)
-npm run test:watch  # Vitest watch mode
-npm run test:e2e    # Playwright E2E tests (tests/e2e/)
+npm run typecheck        # Strict TypeScript check across app, node & test projects
+npm run lint             # ESLint flat config across source, scripts, tests, and config files
+npm run test             # Vitest unit tests (tests/unit/)
+npm run test:watch       # Vitest watch mode
+npm run test:e2e         # Playwright E2E tests (tests/e2e/)
+npm run assets:index     # Regenerate public/assets/manifests/registry.index.json
+npm run assets:validate  # Run Phase 02 asset validation gates
 ```
+
+See [`docs/ASSET_MANAGEMENT.md`](docs/ASSET_MANAGEMENT.md) for the complete asset registry, manifest schema v2, duplicate-safe acquisition workflow, and validation gates.
 
 > **Note on Playwright:** Browser binaries are intentionally not downloaded during initial setup. Install them on machines/CI environments that run E2E tests with `npx playwright install`.
 
