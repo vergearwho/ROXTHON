@@ -1,10 +1,7 @@
 import crypto from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
-import {
-  inspectGlbBuffer,
-  parseGlbWithThreeLoader,
-} from '../src/engine/assets/glbValidator.ts';
+import { inspectGlbBuffer } from '../src/engine/assets/glbValidator.ts';
 import {
   ASSET_CATEGORIES,
   MANIFEST_SCHEMAS,
@@ -17,8 +14,10 @@ import {
   validateCrossReferences,
   validateSkeletonCompatibility,
 } from '../src/engine/assets/registry.ts';
+import { validateGlbsWithBrowser } from './lib/browserGlbValidator.mjs';
 
 const publicDir = path.resolve(process.cwd(), 'public');
+const threeDir = path.resolve(process.cwd(), 'node_modules', 'three');
 const assetsRoot = path.join(publicDir, 'assets');
 const manifestsDir = path.join(assetsRoot, 'manifests');
 const skeletonProfilesPath = path.join(manifestsDir, 'skeleton-profiles.json');
@@ -120,7 +119,7 @@ async function main() {
 
   // Stop early if any manifest failed schema parsing.
   if (Object.keys(manifests).length !== ASSET_CATEGORIES.length) {
-    reportAndExit(issues, null, skeletonProfiles);
+    reportAndExit(issues, null, skeletonProfiles, null);
     return;
   }
 
@@ -152,8 +151,9 @@ async function main() {
     skeletonProfiles.profiles.map((p) => [p.profileId, p]),
   );
 
-  // Gate 4, 5, 6, 7: Per-entry integrity (SHA-256 + byte size), GLB structural + Three.js load, skeleton compatibility, attribution
+  // Gate 4, 5, 6, 7: Per-entry integrity (SHA-256 + byte size), GLB structural + queued browser Three.js load, skeleton compatibility, attribution
   const referencedPaths = new Set();
+  const glbTargetsForBrowser = [];
   for (const category of ASSET_CATEGORIES) {
     for (const entry of manifests[category].entries) {
       referencedPaths.add(entry.path);
@@ -217,20 +217,10 @@ async function main() {
         }
 
         if (glb.valid) {
-          try {
-            const arrayBuffer = buffer.buffer.slice(
-              buffer.byteOffset,
-              buffer.byteOffset + buffer.byteLength,
-            );
-            await parseGlbWithThreeLoader(arrayBuffer);
-          } catch (error) {
-            issues.push({
-              gate: 'glb',
-              severity: 'error',
-              assetId: entry.id,
-              message: `Three.js GLTFLoader failed to parse ${entry.path}: ${error instanceof Error ? error.message : String(error)}`,
-            });
-          }
+          glbTargetsForBrowser.push({
+            assetId: entry.id,
+            urlPath: entry.path,
+          });
 
           if (category === 'characters') {
             const profile =
@@ -251,6 +241,51 @@ async function main() {
     }
   }
 
+  let browserValidationSummary = null;
+  if (glbTargetsForBrowser.length > 0) {
+    try {
+      const browserRun = await validateGlbsWithBrowser(glbTargetsForBrowser, {
+        publicDir,
+        threeDir,
+      });
+      let passedCount = 0;
+      let failedCount = 0;
+      for (const target of glbTargetsForBrowser) {
+        const result = browserRun.results.get(target.assetId);
+        if (!result || !result.ok) {
+          failedCount += 1;
+          const detail = result?.error || 'Unknown browser GLTFLoader failure.';
+          issues.push({
+            gate: 'glb',
+            severity: 'error',
+            assetId: target.assetId,
+            message: `Browser Three.js GLTFLoader failed to parse ${target.urlPath}: ${detail}`,
+          });
+        } else {
+          passedCount += 1;
+        }
+      }
+      browserValidationSummary = {
+        total: glbTargetsForBrowser.length,
+        passed: passedCount,
+        failed: failedCount,
+        browserSource: browserRun.browserSource,
+      };
+    } catch (error) {
+      issues.push({
+        gate: 'glb',
+        severity: 'error',
+        message: `Browser GLTFLoader validation environment failed: ${error instanceof Error ? error.message : String(error)}`,
+      });
+      browserValidationSummary = {
+        total: glbTargetsForBrowser.length,
+        passed: 0,
+        failed: glbTargetsForBrowser.length,
+        browserSource: 'unavailable',
+      };
+    }
+  }
+
   // Flag orphan files sitting in public/assets outside manifests/
   const filesOnDisk = collectAssetFilesOnDisk(assetsRoot);
   for (const relPath of filesOnDisk) {
@@ -263,10 +298,10 @@ async function main() {
     }
   }
 
-  reportAndExit(issues, index, skeletonProfiles);
+  reportAndExit(issues, index, skeletonProfiles, browserValidationSummary);
 }
 
-function reportAndExit(issues, index, skeletonProfiles) {
+function reportAndExit(issues, index, skeletonProfiles, browserValidationSummary) {
   const errors = issues.filter((i) => i.severity === 'error');
   const warnings = issues.filter((i) => i.severity === 'warning');
 
@@ -293,6 +328,11 @@ function reportAndExit(issues, index, skeletonProfiles) {
     );
     console.log(
       `Total tracked bytes: ${index.sizeSummary.totalBytes}`,
+    );
+  }
+  if (browserValidationSummary) {
+    console.log(
+      `Browser GLTFLoader: ${browserValidationSummary.passed}/${browserValidationSummary.total} passed, ${browserValidationSummary.failed} failed (${browserValidationSummary.browserSource})`,
     );
   }
 

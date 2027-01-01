@@ -1,15 +1,15 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-31T15:03:09.287Z",
+  "generatedAt": "2027-01-01T07:35:47.326Z",
   "manifests": {
     "characters": {
       "path": "/assets/manifests/characters.manifest.json",
-      "entryCount": 0,
+      "entryCount": 10,
       "statusCounts": {
         "planned": 0,
         "approved": 0,
         "acquiring": 0,
-        "downloaded": 0,
+        "downloaded": 10,
         "validated": 0,
         "rejected": 0,
         "deprecated": 0
@@ -96,16 +96,89 @@
   },
   "rosterSummary": {
     "totalSlots": 10,
-    "assignedSlots": 0,
-    "unassignedSlots": 10
+    "assignedSlots": 10,
+    "unassignedSlots": 0
   },
-  "idIndex": {},
-  "checksumIndex": {},
-  "dedupeKeyIndex": {},
+  "idIndex": {
+    "chr_bastian_keller_animated": {
+      "category": "characters",
+      "path": "/assets/characters/bastian-keller-animated.glb",
+      "status": "downloaded"
+    },
+    "chr_dorje_sherpa_animated": {
+      "category": "characters",
+      "path": "/assets/characters/dorje-sherpa-animated.glb",
+      "status": "downloaded"
+    },
+    "chr_dragos_ionescu_animated": {
+      "category": "characters",
+      "path": "/assets/characters/dragos-ionescu-animated.glb",
+      "status": "downloaded"
+    },
+    "chr_kinetic_mecha_duelist_haruto_animated": {
+      "category": "characters",
+      "path": "/assets/characters/kinetic-mecha-duelist-haruto-animated.glb",
+      "status": "downloaded"
+    },
+    "chr_kwok_wing_leung_animated": {
+      "category": "characters",
+      "path": "/assets/characters/kwok-wing-leung-animated.glb",
+      "status": "downloaded"
+    },
+    "chr_oddvar_grimkelsson_animated": {
+      "category": "characters",
+      "path": "/assets/characters/oddvar-grimkelsson-animated.glb",
+      "status": "downloaded"
+    },
+    "chr_photini_makrides_animated": {
+      "category": "characters",
+      "path": "/assets/characters/photini-makrides-animated.glb",
+      "status": "downloaded"
+    },
+    "chr_soraia_bento_animated": {
+      "category": "characters",
+      "path": "/assets/characters/soraia-bento-animated.glb",
+      "status": "downloaded"
+    },
+    "chr_soraya_bahrami_animated": {
+      "category": "characters",
+      "path": "/assets/characters/soraya-bahrami-animated.glb",
+      "status": "downloaded"
+    },
+    "chr_vahan_melkonyan_animated": {
+      "category": "characters",
+      "path": "/assets/characters/vahan-melkonyan-animated.glb",
+      "status": "downloaded"
+    }
+  },
+  "checksumIndex": {
+    "11b1e6104307eb49db1713ec48af0d964cb609f52cd2eaadf48b667f26e34b86": "chr_bastian_keller_animated",
+    "852c3269544876ffc77866d07d3fd5da9862f827d0b0e1453acd02177abc6ba4": "chr_dorje_sherpa_animated",
+    "7c4eea5402da775540a2795acd78803fe43065099fc371a42dee2d2757669f8d": "chr_dragos_ionescu_animated",
+    "877ffd34b2204e5e0d6bb891bcc86cc02b5641bffc0e845a784bb669c856edab": "chr_kinetic_mecha_duelist_haruto_animated",
+    "8f908e38bc9729b962f92ad1eacfbcdd06c083a4117a44c903fe2341242fc49f": "chr_kwok_wing_leung_animated",
+    "a6c38ff58251813d3c36441675d63c72e10ed06c8c7ab13eae551f23841abaf6": "chr_oddvar_grimkelsson_animated",
+    "c67f8d759c02e3644f5eb070bb89768c00bc5c5fd09093adce5d1208756628c2": "chr_photini_makrides_animated",
+    "1524cfb4540fcfd144e29a8bbd73c73d334e61b1d9930e009498d05163bc6a47": "chr_soraia_bento_animated",
+    "035834b2e3922c99abcfeb8a009e6545457f0669cba842412ffa68caf046b10b": "chr_soraya_bahrami_animated",
+    "7453670d6ac8ed0220c8abea8ce4f4b62f1fea3cadd8a12e7b179cec3d66d9dc": "chr_vahan_melkonyan_animated"
+  },
+  "dedupeKeyIndex": {
+    "opengame:bastian-keller-animated.glb:1.0.0": "chr_bastian_keller_animated",
+    "opengame:dorje-sherpa-animated.glb:1.0.0": "chr_dorje_sherpa_animated",
+    "opengame:dragos-ionescu-animated.glb:1.0.0": "chr_dragos_ionescu_animated",
+    "opengame:kinetic-mecha-duelist-haruto-animated.glb:1.0.0": "chr_kinetic_mecha_duelist_haruto_animated",
+    "opengame:kwok-wing-leung-animated.glb:1.0.0": "chr_kwok_wing_leung_animated",
+    "opengame:oddvar-grimkelsson-animated.glb:1.0.0": "chr_oddvar_grimkelsson_animated",
+    "opengame:photini-makrides-animated.glb:1.0.0": "chr_photini_makrides_animated",
+    "opengame:soraia-bento-animated.glb:1.0.0": "chr_soraia_bento_animated",
+    "opengame:soraya-bahrami-animated.glb:1.0.0": "chr_soraya_bahrami_animated",
+    "opengame:vahan-melkonyan-animated.glb:1.0.0": "chr_vahan_melkonyan_animated"
+  },
   "sizeSummary": {
-    "totalBytes": 0,
+    "totalBytes": 225463968,
     "byCategoryBytes": {
-      "characters": 0,
+      "characters": 225463968,
       "animations": 0,
       "stages": 0,
       "textures": 0,

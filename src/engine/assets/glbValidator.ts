@@ -253,6 +253,9 @@ export function inspectGlbBuffer(
 /**
  * Verifies a GLB binary loads cleanly through Three.js GLTFLoader.parse().
  * Deferred via dynamic import so Three.js is never eagerly pulled into startup chunks.
+ * Note: Three.js GLTFLoader requires browser globals (self, URL.createObjectURL,
+ * Image/createImageBitmap) to decode embedded textures; CLI validation scripts
+ * should run this check via headless Chromium (scripts/lib/browserGlbValidator.mjs).
  */
 export async function parseGlbWithThreeLoader(
   buffer: ArrayBuffer,

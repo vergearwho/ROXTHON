@@ -2,16 +2,887 @@
   "schemaVersion": 2,
   "category": "characters",
   "rosterSlots": [
-    { "slot": 1, "status": "unassigned", "characterId": null, "displayName": null },
-    { "slot": 2, "status": "unassigned", "characterId": null, "displayName": null },
-    { "slot": 3, "status": "unassigned", "characterId": null, "displayName": null },
-    { "slot": 4, "status": "unassigned", "characterId": null, "displayName": null },
-    { "slot": 5, "status": "unassigned", "characterId": null, "displayName": null },
-    { "slot": 6, "status": "unassigned", "characterId": null, "displayName": null },
-    { "slot": 7, "status": "unassigned", "characterId": null, "displayName": null },
-    { "slot": 8, "status": "unassigned", "characterId": null, "displayName": null },
-    { "slot": 9, "status": "unassigned", "characterId": null, "displayName": null },
-    { "slot": 10, "status": "unassigned", "characterId": null, "displayName": null }
+    {
+      "slot": 1,
+      "status": "assigned",
+      "characterId": "chr_bastian_keller_animated",
+      "displayName": "bastian-keller-animated"
+    },
+    {
+      "slot": 2,
+      "status": "assigned",
+      "characterId": "chr_dorje_sherpa_animated",
+      "displayName": "dorje-sherpa-animated"
+    },
+    {
+      "slot": 3,
+      "status": "assigned",
+      "characterId": "chr_dragos_ionescu_animated",
+      "displayName": "dragos-ionescu-animated"
+    },
+    {
+      "slot": 4,
+      "status": "assigned",
+      "characterId": "chr_kinetic_mecha_duelist_haruto_animated",
+      "displayName": "kinetic-mecha-duelist-haruto-animated"
+    },
+    {
+      "slot": 5,
+      "status": "assigned",
+      "characterId": "chr_kwok_wing_leung_animated",
+      "displayName": "kwok-wing-leung-animated"
+    },
+    {
+      "slot": 6,
+      "status": "assigned",
+      "characterId": "chr_oddvar_grimkelsson_animated",
+      "displayName": "oddvar-grimkelsson-animated"
+    },
+    {
+      "slot": 7,
+      "status": "assigned",
+      "characterId": "chr_photini_makrides_animated",
+      "displayName": "photini-makrides-animated"
+    },
+    {
+      "slot": 8,
+      "status": "assigned",
+      "characterId": "chr_soraia_bento_animated",
+      "displayName": "soraia-bento-animated"
+    },
+    {
+      "slot": 9,
+      "status": "assigned",
+      "characterId": "chr_soraya_bahrami_animated",
+      "displayName": "soraya-bahrami-animated"
+    },
+    {
+      "slot": 10,
+      "status": "assigned",
+      "characterId": "chr_vahan_melkonyan_animated",
+      "displayName": "vahan-melkonyan-animated"
+    }
   ],
-  "entries": []
+  "entries": [
+    {
+      "id": "chr_bastian_keller_animated",
+      "name": "bastian-keller-animated",
+      "category": "characters",
+      "path": "/assets/characters/bastian-keller-animated.glb",
+      "format": "glb",
+      "version": "1.0.0",
+      "tags": [
+        "opengame",
+        "original"
+      ],
+      "sha256": "11b1e6104307eb49db1713ec48af0d964cb609f52cd2eaadf48b667f26e34b86",
+      "fileSizeBytes": 22534112,
+      "dedupeKey": "opengame:bastian-keller-animated.glb:1.0.0",
+      "status": "downloaded",
+      "source": {
+        "kind": "external",
+        "provider": "OpenGame",
+        "originRef": null,
+        "externalId": "bastian-keller-animated.glb",
+        "acquiredAt": "2027-01-01T07:34:27.404Z"
+      },
+      "verification": {
+        "verifiedAt": null,
+        "verifiedBy": null,
+        "checks": {
+          "fileIntegrity": "pass",
+          "glbLoad": "pass",
+          "skeletonCompatibility": "pass",
+          "animationAvailability": "pass",
+          "textureReferences": "pass",
+          "sizeBudget": "pending",
+          "licenseRecord": "pending"
+        },
+        "notes": [
+          "Original filename preserved: bastian-keller-animated.glb",
+          "Embedded animation clips detected: 168 (matches expected 168).",
+          "Observed embedded images: 3 (image/jpeg, image/jpeg, image/jpeg)",
+          "Observed triangle count: 186270",
+          "Embedded animations verified: 168 clips (all 10 models share identical clip name set).",
+          "License/attribution record still pending before promoting status to validated.",
+          "Browser Three.js GLTFLoader verified: loaded=true, bones=52, rootBone=mixamorigHips (sanitized from mixamorig:Hips), animations=168/168, height=1.807m."
+        ]
+      },
+      "attribution": {
+        "licenseId": null,
+        "author": null,
+        "copyrightNotice": null,
+        "commercialUseAllowed": null,
+        "modificationsAllowed": null,
+        "attributionRequired": null,
+        "attributionText": null,
+        "licenseDocumentPath": null
+      },
+      "rosterSlot": 1,
+      "model": {
+        "primaryAssetPath": "/assets/characters/bastian-keller-animated.glb",
+        "format": "glb",
+        "originalPreserved": true,
+        "compression": "none",
+        "triangleCount": 186270,
+        "meshCount": 1,
+        "lods": []
+      },
+      "skeleton": {
+        "profileId": "opengame_mixamo_52",
+        "rootBone": "mixamorig:Hips",
+        "boneCount": 52,
+        "missingRequiredBones": [],
+        "bindPose": "unknown",
+        "hasSkinWeights": true
+      },
+      "materials": [
+        {
+          "name": "bastian-keller",
+          "shaderType": "pbr",
+          "textureRefs": []
+        }
+      ],
+      "variants": [],
+      "animationSetRef": []
+    },
+    {
+      "id": "chr_dorje_sherpa_animated",
+      "name": "dorje-sherpa-animated",
+      "category": "characters",
+      "path": "/assets/characters/dorje-sherpa-animated.glb",
+      "format": "glb",
+      "version": "1.0.0",
+      "tags": [
+        "opengame",
+        "original"
+      ],
+      "sha256": "852c3269544876ffc77866d07d3fd5da9862f827d0b0e1453acd02177abc6ba4",
+      "fileSizeBytes": 22624816,
+      "dedupeKey": "opengame:dorje-sherpa-animated.glb:1.0.0",
+      "status": "downloaded",
+      "source": {
+        "kind": "external",
+        "provider": "OpenGame",
+        "originRef": null,
+        "externalId": "dorje-sherpa-animated.glb",
+        "acquiredAt": "2027-01-01T07:34:27.404Z"
+      },
+      "verification": {
+        "verifiedAt": null,
+        "verifiedBy": null,
+        "checks": {
+          "fileIntegrity": "pass",
+          "glbLoad": "pass",
+          "skeletonCompatibility": "pass",
+          "animationAvailability": "pass",
+          "textureReferences": "pass",
+          "sizeBudget": "pending",
+          "licenseRecord": "pending"
+        },
+        "notes": [
+          "Original filename preserved: dorje-sherpa-animated.glb",
+          "Embedded animation clips detected: 168 (matches expected 168).",
+          "Observed embedded images: 3 (image/jpeg, image/jpeg, image/jpeg)",
+          "Observed triangle count: 187188",
+          "Embedded animations verified: 168 clips (all 10 models share identical clip name set).",
+          "License/attribution record still pending before promoting status to validated.",
+          "Browser Three.js GLTFLoader verified: loaded=true, bones=52, rootBone=mixamorigHips (sanitized from mixamorig:Hips), animations=168/168, height=1.793m."
+        ]
+      },
+      "attribution": {
+        "licenseId": null,
+        "author": null,
+        "copyrightNotice": null,
+        "commercialUseAllowed": null,
+        "modificationsAllowed": null,
+        "attributionRequired": null,
+        "attributionText": null,
+        "licenseDocumentPath": null
+      },
+      "rosterSlot": 2,
+      "model": {
+        "primaryAssetPath": "/assets/characters/dorje-sherpa-animated.glb",
+        "format": "glb",
+        "originalPreserved": true,
+        "compression": "none",
+        "triangleCount": 187188,
+        "meshCount": 1,
+        "lods": []
+      },
+      "skeleton": {
+        "profileId": "opengame_mixamo_52",
+        "rootBone": "mixamorig:Hips",
+        "boneCount": 52,
+        "missingRequiredBones": [],
+        "bindPose": "unknown",
+        "hasSkinWeights": true
+      },
+      "materials": [
+        {
+          "name": "dorje-sherpa",
+          "shaderType": "pbr",
+          "textureRefs": []
+        }
+      ],
+      "variants": [],
+      "animationSetRef": []
+    },
+    {
+      "id": "chr_dragos_ionescu_animated",
+      "name": "dragos-ionescu-animated",
+      "category": "characters",
+      "path": "/assets/characters/dragos-ionescu-animated.glb",
+      "format": "glb",
+      "version": "1.0.0",
+      "tags": [
+        "opengame",
+        "original"
+      ],
+      "sha256": "7c4eea5402da775540a2795acd78803fe43065099fc371a42dee2d2757669f8d",
+      "fileSizeBytes": 22537688,
+      "dedupeKey": "opengame:dragos-ionescu-animated.glb:1.0.0",
+      "status": "downloaded",
+      "source": {
+        "kind": "external",
+        "provider": "OpenGame",
+        "originRef": null,
+        "externalId": "dragos-ionescu-animated.glb",
+        "acquiredAt": "2027-01-01T07:34:27.404Z"
+      },
+      "verification": {
+        "verifiedAt": null,
+        "verifiedBy": null,
+        "checks": {
+          "fileIntegrity": "pass",
+          "glbLoad": "pass",
+          "skeletonCompatibility": "pass",
+          "animationAvailability": "pass",
+          "textureReferences": "pass",
+          "sizeBudget": "pending",
+          "licenseRecord": "pending"
+        },
+        "notes": [
+          "Original filename preserved: dragos-ionescu-animated.glb",
+          "Embedded animation clips detected: 168 (matches expected 168).",
+          "Observed embedded images: 3 (image/jpeg, image/jpeg, image/jpeg)",
+          "Observed triangle count: 193858",
+          "Embedded animations verified: 168 clips (all 10 models share identical clip name set).",
+          "License/attribution record still pending before promoting status to validated.",
+          "Browser Three.js GLTFLoader verified: loaded=true, bones=52, rootBone=mixamorigHips (sanitized from mixamorig:Hips), animations=168/168, height=1.804m."
+        ]
+      },
+      "attribution": {
+        "licenseId": null,
+        "author": null,
+        "copyrightNotice": null,
+        "commercialUseAllowed": null,
+        "modificationsAllowed": null,
+        "attributionRequired": null,
+        "attributionText": null,
+        "licenseDocumentPath": null
+      },
+      "rosterSlot": 3,
+      "model": {
+        "primaryAssetPath": "/assets/characters/dragos-ionescu-animated.glb",
+        "format": "glb",
+        "originalPreserved": true,
+        "compression": "none",
+        "triangleCount": 193858,
+        "meshCount": 1,
+        "lods": []
+      },
+      "skeleton": {
+        "profileId": "opengame_mixamo_52",
+        "rootBone": "mixamorig:Hips",
+        "boneCount": 52,
+        "missingRequiredBones": [],
+        "bindPose": "unknown",
+        "hasSkinWeights": true
+      },
+      "materials": [
+        {
+          "name": "dragos-ionescu",
+          "shaderType": "pbr",
+          "textureRefs": []
+        }
+      ],
+      "variants": [],
+      "animationSetRef": []
+    },
+    {
+      "id": "chr_kinetic_mecha_duelist_haruto_animated",
+      "name": "kinetic-mecha-duelist-haruto-animated",
+      "category": "characters",
+      "path": "/assets/characters/kinetic-mecha-duelist-haruto-animated.glb",
+      "format": "glb",
+      "version": "1.0.0",
+      "tags": [
+        "opengame",
+        "original"
+      ],
+      "sha256": "877ffd34b2204e5e0d6bb891bcc86cc02b5641bffc0e845a784bb669c856edab",
+      "fileSizeBytes": 21243252,
+      "dedupeKey": "opengame:kinetic-mecha-duelist-haruto-animated.glb:1.0.0",
+      "status": "downloaded",
+      "source": {
+        "kind": "external",
+        "provider": "OpenGame",
+        "originRef": null,
+        "externalId": "kinetic-mecha-duelist-haruto-animated.glb",
+        "acquiredAt": "2027-01-01T07:34:27.404Z"
+      },
+      "verification": {
+        "verifiedAt": null,
+        "verifiedBy": null,
+        "checks": {
+          "fileIntegrity": "pass",
+          "glbLoad": "pass",
+          "skeletonCompatibility": "pass",
+          "animationAvailability": "pass",
+          "textureReferences": "pass",
+          "sizeBudget": "pending",
+          "licenseRecord": "pending"
+        },
+        "notes": [
+          "Original filename preserved: kinetic-mecha-duelist-haruto-animated.glb",
+          "Embedded animation clips detected: 168 (matches expected 168).",
+          "Observed embedded images: 3 (image/jpeg, image/jpeg, image/jpeg)",
+          "Observed triangle count: 177493",
+          "Embedded animations verified: 168 clips (all 10 models share identical clip name set).",
+          "License/attribution record still pending before promoting status to validated.",
+          "Browser Three.js GLTFLoader verified: loaded=true, bones=52, rootBone=mixamorigHips (sanitized from mixamorig:Hips), animations=168/168, height=1.8m."
+        ]
+      },
+      "attribution": {
+        "licenseId": null,
+        "author": null,
+        "copyrightNotice": null,
+        "commercialUseAllowed": null,
+        "modificationsAllowed": null,
+        "attributionRequired": null,
+        "attributionText": null,
+        "licenseDocumentPath": null
+      },
+      "rosterSlot": 4,
+      "model": {
+        "primaryAssetPath": "/assets/characters/kinetic-mecha-duelist-haruto-animated.glb",
+        "format": "glb",
+        "originalPreserved": true,
+        "compression": "none",
+        "triangleCount": 177493,
+        "meshCount": 1,
+        "lods": []
+      },
+      "skeleton": {
+        "profileId": "opengame_mixamo_52",
+        "rootBone": "mixamorig:Hips",
+        "boneCount": 52,
+        "missingRequiredBones": [],
+        "bindPose": "unknown",
+        "hasSkinWeights": true
+      },
+      "materials": [
+        {
+          "name": "kinetic-mecha-duelist-haruto",
+          "shaderType": "pbr",
+          "textureRefs": []
+        }
+      ],
+      "variants": [],
+      "animationSetRef": []
+    },
+    {
+      "id": "chr_kwok_wing_leung_animated",
+      "name": "kwok-wing-leung-animated",
+      "category": "characters",
+      "path": "/assets/characters/kwok-wing-leung-animated.glb",
+      "format": "glb",
+      "version": "1.0.0",
+      "tags": [
+        "opengame",
+        "original"
+      ],
+      "sha256": "8f908e38bc9729b962f92ad1eacfbcdd06c083a4117a44c903fe2341242fc49f",
+      "fileSizeBytes": 23828460,
+      "dedupeKey": "opengame:kwok-wing-leung-animated.glb:1.0.0",
+      "status": "downloaded",
+      "source": {
+        "kind": "external",
+        "provider": "OpenGame",
+        "originRef": null,
+        "externalId": "kwok-wing-leung-animated.glb",
+        "acquiredAt": "2027-01-01T07:34:27.404Z"
+      },
+      "verification": {
+        "verifiedAt": null,
+        "verifiedBy": null,
+        "checks": {
+          "fileIntegrity": "pass",
+          "glbLoad": "pass",
+          "skeletonCompatibility": "pass",
+          "animationAvailability": "pass",
+          "textureReferences": "pass",
+          "sizeBudget": "pending",
+          "licenseRecord": "pending"
+        },
+        "notes": [
+          "Original filename preserved: kwok-wing-leung-animated.glb",
+          "Embedded animation clips detected: 168 (matches expected 168).",
+          "Observed embedded images: 3 (image/jpeg, image/jpeg, image/jpeg)",
+          "Observed triangle count: 201388",
+          "Embedded animations verified: 168 clips (all 10 models share identical clip name set).",
+          "License/attribution record still pending before promoting status to validated.",
+          "Browser Three.js GLTFLoader verified: loaded=true, bones=52, rootBone=mixamorigHips (sanitized from mixamorig:Hips), animations=168/168, height=1.795m."
+        ]
+      },
+      "attribution": {
+        "licenseId": null,
+        "author": null,
+        "copyrightNotice": null,
+        "commercialUseAllowed": null,
+        "modificationsAllowed": null,
+        "attributionRequired": null,
+        "attributionText": null,
+        "licenseDocumentPath": null
+      },
+      "rosterSlot": 5,
+      "model": {
+        "primaryAssetPath": "/assets/characters/kwok-wing-leung-animated.glb",
+        "format": "glb",
+        "originalPreserved": true,
+        "compression": "none",
+        "triangleCount": 201388,
+        "meshCount": 1,
+        "lods": []
+      },
+      "skeleton": {
+        "profileId": "opengame_mixamo_52",
+        "rootBone": "mixamorig:Hips",
+        "boneCount": 52,
+        "missingRequiredBones": [],
+        "bindPose": "unknown",
+        "hasSkinWeights": true
+      },
+      "materials": [
+        {
+          "name": "kwok-wing-leung",
+          "shaderType": "pbr",
+          "textureRefs": []
+        }
+      ],
+      "variants": [],
+      "animationSetRef": []
+    },
+    {
+      "id": "chr_oddvar_grimkelsson_animated",
+      "name": "oddvar-grimkelsson-animated",
+      "category": "characters",
+      "path": "/assets/characters/oddvar-grimkelsson-animated.glb",
+      "format": "glb",
+      "version": "1.0.0",
+      "tags": [
+        "opengame",
+        "original"
+      ],
+      "sha256": "a6c38ff58251813d3c36441675d63c72e10ed06c8c7ab13eae551f23841abaf6",
+      "fileSizeBytes": 17860396,
+      "dedupeKey": "opengame:oddvar-grimkelsson-animated.glb:1.0.0",
+      "status": "downloaded",
+      "source": {
+        "kind": "external",
+        "provider": "OpenGame",
+        "originRef": null,
+        "externalId": "oddvar-grimkelsson-animated.glb",
+        "acquiredAt": "2027-01-01T07:34:27.404Z"
+      },
+      "verification": {
+        "verifiedAt": null,
+        "verifiedBy": null,
+        "checks": {
+          "fileIntegrity": "pass",
+          "glbLoad": "pass",
+          "skeletonCompatibility": "pass",
+          "animationAvailability": "pass",
+          "textureReferences": "pass",
+          "sizeBudget": "pending",
+          "licenseRecord": "pending"
+        },
+        "notes": [
+          "Original filename preserved: oddvar-grimkelsson-animated.glb",
+          "Embedded animation clips detected: 168 (matches expected 168).",
+          "Observed embedded images: 3 (image/jpeg, image/jpeg, image/jpeg)",
+          "Observed triangle count: 76934",
+          "Embedded animations verified: 168 clips (all 10 models share identical clip name set).",
+          "License/attribution record still pending before promoting status to validated.",
+          "Browser Three.js GLTFLoader verified: loaded=true, bones=52, rootBone=mixamorigHips (sanitized from mixamorig:Hips), animations=168/168, height=1.798m."
+        ]
+      },
+      "attribution": {
+        "licenseId": null,
+        "author": null,
+        "copyrightNotice": null,
+        "commercialUseAllowed": null,
+        "modificationsAllowed": null,
+        "attributionRequired": null,
+        "attributionText": null,
+        "licenseDocumentPath": null
+      },
+      "rosterSlot": 6,
+      "model": {
+        "primaryAssetPath": "/assets/characters/oddvar-grimkelsson-animated.glb",
+        "format": "glb",
+        "originalPreserved": true,
+        "compression": "none",
+        "triangleCount": 76934,
+        "meshCount": 1,
+        "lods": []
+      },
+      "skeleton": {
+        "profileId": "opengame_mixamo_52",
+        "rootBone": "mixamorig:Hips",
+        "boneCount": 52,
+        "missingRequiredBones": [],
+        "bindPose": "unknown",
+        "hasSkinWeights": true
+      },
+      "materials": [
+        {
+          "name": "oddvar-grimkelsson",
+          "shaderType": "pbr",
+          "textureRefs": []
+        }
+      ],
+      "variants": [],
+      "animationSetRef": []
+    },
+    {
+      "id": "chr_photini_makrides_animated",
+      "name": "photini-makrides-animated",
+      "category": "characters",
+      "path": "/assets/characters/photini-makrides-animated.glb",
+      "format": "glb",
+      "version": "1.0.0",
+      "tags": [
+        "opengame",
+        "original"
+      ],
+      "sha256": "c67f8d759c02e3644f5eb070bb89768c00bc5c5fd09093adce5d1208756628c2",
+      "fileSizeBytes": 22096152,
+      "dedupeKey": "opengame:photini-makrides-animated.glb:1.0.0",
+      "status": "downloaded",
+      "source": {
+        "kind": "external",
+        "provider": "OpenGame",
+        "originRef": null,
+        "externalId": "photini-makrides-animated.glb",
+        "acquiredAt": "2027-01-01T07:34:27.404Z"
+      },
+      "verification": {
+        "verifiedAt": null,
+        "verifiedBy": null,
+        "checks": {
+          "fileIntegrity": "pass",
+          "glbLoad": "pass",
+          "skeletonCompatibility": "pass",
+          "animationAvailability": "pass",
+          "textureReferences": "pass",
+          "sizeBudget": "pending",
+          "licenseRecord": "pending"
+        },
+        "notes": [
+          "Original filename preserved: photini-makrides-animated.glb",
+          "Embedded animation clips detected: 168 (matches expected 168).",
+          "Observed embedded images: 3 (image/jpeg, image/jpeg, image/jpeg)",
+          "Observed triangle count: 197885",
+          "Embedded animations verified: 168 clips (all 10 models share identical clip name set).",
+          "License/attribution record still pending before promoting status to validated.",
+          "Browser Three.js GLTFLoader verified: loaded=true, bones=52, rootBone=mixamorigHips (sanitized from mixamorig:Hips), animations=168/168, height=1.803m."
+        ]
+      },
+      "attribution": {
+        "licenseId": null,
+        "author": null,
+        "copyrightNotice": null,
+        "commercialUseAllowed": null,
+        "modificationsAllowed": null,
+        "attributionRequired": null,
+        "attributionText": null,
+        "licenseDocumentPath": null
+      },
+      "rosterSlot": 7,
+      "model": {
+        "primaryAssetPath": "/assets/characters/photini-makrides-animated.glb",
+        "format": "glb",
+        "originalPreserved": true,
+        "compression": "none",
+        "triangleCount": 197885,
+        "meshCount": 1,
+        "lods": []
+      },
+      "skeleton": {
+        "profileId": "opengame_mixamo_52",
+        "rootBone": "mixamorig:Hips",
+        "boneCount": 52,
+        "missingRequiredBones": [],
+        "bindPose": "unknown",
+        "hasSkinWeights": true
+      },
+      "materials": [
+        {
+          "name": "photini-makrides",
+          "shaderType": "pbr",
+          "textureRefs": []
+        }
+      ],
+      "variants": [],
+      "animationSetRef": []
+    },
+    {
+      "id": "chr_soraia_bento_animated",
+      "name": "soraia-bento-animated",
+      "category": "characters",
+      "path": "/assets/characters/soraia-bento-animated.glb",
+      "format": "glb",
+      "version": "1.0.0",
+      "tags": [
+        "opengame",
+        "original"
+      ],
+      "sha256": "1524cfb4540fcfd144e29a8bbd73c73d334e61b1d9930e009498d05163bc6a47",
+      "fileSizeBytes": 24374972,
+      "dedupeKey": "opengame:soraia-bento-animated.glb:1.0.0",
+      "status": "downloaded",
+      "source": {
+        "kind": "external",
+        "provider": "OpenGame",
+        "originRef": null,
+        "externalId": "soraia-bento-animated.glb",
+        "acquiredAt": "2027-01-01T07:34:27.404Z"
+      },
+      "verification": {
+        "verifiedAt": null,
+        "verifiedBy": null,
+        "checks": {
+          "fileIntegrity": "pass",
+          "glbLoad": "pass",
+          "skeletonCompatibility": "pass",
+          "animationAvailability": "pass",
+          "textureReferences": "pass",
+          "sizeBudget": "pending",
+          "licenseRecord": "pending"
+        },
+        "notes": [
+          "Original filename preserved: soraia-bento-animated.glb",
+          "Embedded animation clips detected: 168 (matches expected 168).",
+          "Observed embedded images: 3 (image/jpeg, image/jpeg, image/jpeg)",
+          "Observed triangle count: 200418",
+          "Embedded animations verified: 168 clips (all 10 models share identical clip name set).",
+          "License/attribution record still pending before promoting status to validated.",
+          "Browser Three.js GLTFLoader verified: loaded=true, bones=52, rootBone=mixamorigHips (sanitized from mixamorig:Hips), animations=168/168, height=1.8m."
+        ]
+      },
+      "attribution": {
+        "licenseId": null,
+        "author": null,
+        "copyrightNotice": null,
+        "commercialUseAllowed": null,
+        "modificationsAllowed": null,
+        "attributionRequired": null,
+        "attributionText": null,
+        "licenseDocumentPath": null
+      },
+      "rosterSlot": 8,
+      "model": {
+        "primaryAssetPath": "/assets/characters/soraia-bento-animated.glb",
+        "format": "glb",
+        "originalPreserved": true,
+        "compression": "none",
+        "triangleCount": 200418,
+        "meshCount": 1,
+        "lods": []
+      },
+      "skeleton": {
+        "profileId": "opengame_mixamo_52",
+        "rootBone": "mixamorig:Hips",
+        "boneCount": 52,
+        "missingRequiredBones": [],
+        "bindPose": "unknown",
+        "hasSkinWeights": true
+      },
+      "materials": [
+        {
+          "name": "soraia-bento",
+          "shaderType": "pbr",
+          "textureRefs": []
+        }
+      ],
+      "variants": [],
+      "animationSetRef": []
+    },
+    {
+      "id": "chr_soraya_bahrami_animated",
+      "name": "soraya-bahrami-animated",
+      "category": "characters",
+      "path": "/assets/characters/soraya-bahrami-animated.glb",
+      "format": "glb",
+      "version": "1.0.0",
+      "tags": [
+        "opengame",
+        "original"
+      ],
+      "sha256": "035834b2e3922c99abcfeb8a009e6545457f0669cba842412ffa68caf046b10b",
+      "fileSizeBytes": 23530616,
+      "dedupeKey": "opengame:soraya-bahrami-animated.glb:1.0.0",
+      "status": "downloaded",
+      "source": {
+        "kind": "external",
+        "provider": "OpenGame",
+        "originRef": null,
+        "externalId": "soraya-bahrami-animated.glb",
+        "acquiredAt": "2027-01-01T07:34:27.404Z"
+      },
+      "verification": {
+        "verifiedAt": null,
+        "verifiedBy": null,
+        "checks": {
+          "fileIntegrity": "pass",
+          "glbLoad": "pass",
+          "skeletonCompatibility": "pass",
+          "animationAvailability": "pass",
+          "textureReferences": "pass",
+          "sizeBudget": "pending",
+          "licenseRecord": "pending"
+        },
+        "notes": [
+          "Original filename preserved: soraya-bahrami-animated.glb",
+          "Embedded animation clips detected: 168 (matches expected 168).",
+          "Observed embedded images: 3 (image/jpeg, image/jpeg, image/jpeg)",
+          "Observed triangle count: 176288",
+          "Embedded animations verified: 168 clips (all 10 models share identical clip name set).",
+          "License/attribution record still pending before promoting status to validated.",
+          "Browser Three.js GLTFLoader verified: loaded=true, bones=52, rootBone=mixamorigHips (sanitized from mixamorig:Hips), animations=168/168, height=1.801m."
+        ]
+      },
+      "attribution": {
+        "licenseId": null,
+        "author": null,
+        "copyrightNotice": null,
+        "commercialUseAllowed": null,
+        "modificationsAllowed": null,
+        "attributionRequired": null,
+        "attributionText": null,
+        "licenseDocumentPath": null
+      },
+      "rosterSlot": 9,
+      "model": {
+        "primaryAssetPath": "/assets/characters/soraya-bahrami-animated.glb",
+        "format": "glb",
+        "originalPreserved": true,
+        "compression": "none",
+        "triangleCount": 176288,
+        "meshCount": 1,
+        "lods": []
+      },
+      "skeleton": {
+        "profileId": "opengame_mixamo_52",
+        "rootBone": "mixamorig:Hips",
+        "boneCount": 52,
+        "missingRequiredBones": [],
+        "bindPose": "unknown",
+        "hasSkinWeights": true
+      },
+      "materials": [
+        {
+          "name": "soraya-bahrami",
+          "shaderType": "pbr",
+          "textureRefs": []
+        }
+      ],
+      "variants": [],
+      "animationSetRef": []
+    },
+    {
+      "id": "chr_vahan_melkonyan_animated",
+      "name": "vahan-melkonyan-animated",
+      "category": "characters",
+      "path": "/assets/characters/vahan-melkonyan-animated.glb",
+      "format": "glb",
+      "version": "1.0.0",
+      "tags": [
+        "opengame",
+        "original"
+      ],
+      "sha256": "7453670d6ac8ed0220c8abea8ce4f4b62f1fea3cadd8a12e7b179cec3d66d9dc",
+      "fileSizeBytes": 24833504,
+      "dedupeKey": "opengame:vahan-melkonyan-animated.glb:1.0.0",
+      "status": "downloaded",
+      "source": {
+        "kind": "external",
+        "provider": "OpenGame",
+        "originRef": null,
+        "externalId": "vahan-melkonyan-animated.glb",
+        "acquiredAt": "2027-01-01T07:34:27.404Z"
+      },
+      "verification": {
+        "verifiedAt": null,
+        "verifiedBy": null,
+        "checks": {
+          "fileIntegrity": "pass",
+          "glbLoad": "pass",
+          "skeletonCompatibility": "pass",
+          "animationAvailability": "pass",
+          "textureReferences": "pass",
+          "sizeBudget": "pending",
+          "licenseRecord": "pending"
+        },
+        "notes": [
+          "Original filename preserved: vahan-melkonyan-animated.glb",
+          "Embedded animation clips detected: 168 (matches expected 168).",
+          "Observed embedded images: 3 (image/jpeg, image/jpeg, image/jpeg)",
+          "Observed triangle count: 200926",
+          "Embedded animations verified: 168 clips (all 10 models share identical clip name set).",
+          "License/attribution record still pending before promoting status to validated.",
+          "Browser Three.js GLTFLoader verified: loaded=true, bones=52, rootBone=mixamorigHips (sanitized from mixamorig:Hips), animations=168/168, height=1.802m."
+        ]
+      },
+      "attribution": {
+        "licenseId": null,
+        "author": null,
+        "copyrightNotice": null,
+        "commercialUseAllowed": null,
+        "modificationsAllowed": null,
+        "attributionRequired": null,
+        "attributionText": null,
+        "licenseDocumentPath": null
+      },
+      "rosterSlot": 10,
+      "model": {
+        "primaryAssetPath": "/assets/characters/vahan-melkonyan-animated.glb",
+        "format": "glb",
+        "originalPreserved": true,
+        "compression": "none",
+        "triangleCount": 200926,
+        "meshCount": 1,
+        "lods": []
+      },
+      "skeleton": {
+        "profileId": "opengame_mixamo_52",
+        "rootBone": "mixamorig:Hips",
+        "boneCount": 52,
+        "missingRequiredBones": [],
+        "bindPose": "unknown",
+        "hasSkinWeights": true
+      },
+      "materials": [
+        {
+          "name": "vahan-melkonyan",
+          "shaderType": "pbr",
+          "textureRefs": []
+        }
+      ],
+      "variants": [],
+      "animationSetRef": []
+    }
+  ]
 }

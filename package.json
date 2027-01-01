@@ -15,7 +15,9 @@
     "test:watch": "vitest",
     "test:e2e": "playwright test",
     "assets:index": "node scripts/build-registry-index.mjs",
-    "assets:validate": "node scripts/validate-assets.mjs"
+    "assets:validate": "node scripts/validate-assets.mjs",
+    "characters:import": "node scripts/import-characters-zip.mjs",
+    "characters:inspect": "node scripts/inspect-characters.mjs"
   },
   "dependencies": {
     "@dimforge/rapier3d-compat": "^0.21.0",
