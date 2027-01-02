@@ -9,7 +9,10 @@ import {
   buildCharacterEntryFromGlb,
   deriveCharacterIdFromFilename,
 } from '@/engine/assets/characterManifestUtils.ts';
-import { CharacterEntrySchema } from '@/engine/assets/manifestSchemas.ts';
+import {
+  CHARACTER_ROSTER_SLOT_COUNT,
+  CharacterEntrySchema,
+} from '@/engine/assets/manifestSchemas.ts';
 
 describe('character inspection & manifest preparation', () => {
   it('derives deterministic IDs from real GLB filenames without inventing names', () => {
@@ -135,7 +138,7 @@ describe('character inspection & manifest preparation', () => {
         {
           schemaVersion: 2,
           category: 'characters',
-          rosterSlots: Array.from({ length: 10 }, (_, idx) => ({
+          rosterSlots: Array.from({ length: CHARACTER_ROSTER_SLOT_COUNT }, (_, idx) => ({
             slot: idx + 1,
             status: 'unassigned' as const,
             characterId: null,

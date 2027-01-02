@@ -55,12 +55,6 @@
       "status": "assigned",
       "characterId": "chr_soraya_bahrami_animated",
       "displayName": "soraya-bahrami-animated"
-    },
-    {
-      "slot": 10,
-      "status": "assigned",
-      "characterId": "chr_vahan_melkonyan_animated",
-      "displayName": "vahan-melkonyan-animated"
     }
   ],
   "entries": [
@@ -795,88 +789,6 @@
       "materials": [
         {
           "name": "soraya-bahrami",
-          "shaderType": "pbr",
-          "textureRefs": []
-        }
-      ],
-      "variants": [],
-      "animationSetRef": []
-    },
-    {
-      "id": "chr_vahan_melkonyan_animated",
-      "name": "vahan-melkonyan-animated",
-      "category": "characters",
-      "path": "/assets/characters/vahan-melkonyan-animated.glb",
-      "format": "glb",
-      "version": "1.0.0",
-      "tags": [
-        "opengame",
-        "original"
-      ],
-      "sha256": "7453670d6ac8ed0220c8abea8ce4f4b62f1fea3cadd8a12e7b179cec3d66d9dc",
-      "fileSizeBytes": 24833504,
-      "dedupeKey": "opengame:vahan-melkonyan-animated.glb:1.0.0",
-      "status": "downloaded",
-      "source": {
-        "kind": "external",
-        "provider": "OpenGame",
-        "originRef": null,
-        "externalId": "vahan-melkonyan-animated.glb",
-        "acquiredAt": "2027-01-01T07:34:27.404Z"
-      },
-      "verification": {
-        "verifiedAt": null,
-        "verifiedBy": null,
-        "checks": {
-          "fileIntegrity": "pass",
-          "glbLoad": "pass",
-          "skeletonCompatibility": "pass",
-          "animationAvailability": "pass",
-          "textureReferences": "pass",
-          "sizeBudget": "pending",
-          "licenseRecord": "pending"
-        },
-        "notes": [
-          "Original filename preserved: vahan-melkonyan-animated.glb",
-          "Embedded animation clips detected: 168 (matches expected 168).",
-          "Observed embedded images: 3 (image/jpeg, image/jpeg, image/jpeg)",
-          "Observed triangle count: 200926",
-          "Embedded animations verified: 168 clips (all 10 models share identical clip name set).",
-          "License/attribution record still pending before promoting status to validated.",
-          "Browser Three.js GLTFLoader verified: loaded=true, bones=52, rootBone=mixamorigHips (sanitized from mixamorig:Hips), animations=168/168, height=1.802m."
-        ]
-      },
-      "attribution": {
-        "licenseId": null,
-        "author": null,
-        "copyrightNotice": null,
-        "commercialUseAllowed": null,
-        "modificationsAllowed": null,
-        "attributionRequired": null,
-        "attributionText": null,
-        "licenseDocumentPath": null
-      },
-      "rosterSlot": 10,
-      "model": {
-        "primaryAssetPath": "/assets/characters/vahan-melkonyan-animated.glb",
-        "format": "glb",
-        "originalPreserved": true,
-        "compression": "none",
-        "triangleCount": 200926,
-        "meshCount": 1,
-        "lods": []
-      },
-      "skeleton": {
-        "profileId": "opengame_mixamo_52",
-        "rootBone": "mixamorig:Hips",
-        "boneCount": 52,
-        "missingRequiredBones": [],
-        "bindPose": "unknown",
-        "hasSkinWeights": true
-      },
-      "materials": [
-        {
-          "name": "vahan-melkonyan",
           "shaderType": "pbr",
           "textureRefs": []
         }

@@ -1,0 +1,185 @@
+{
+  "proposalNotice": "PROPOSAL ONLY — Do NOT copy into public/assets/manifests/characters.manifest.json until derived GLBs are generated in Blender, pass scripts/validate-character-reconstruction.mjs --require-strict, and complete license/attribution verification.",
+  "schemaTargetVersion": 2,
+  "originalSourceReference": {
+    "characterId": "chr_bastian_keller_animated",
+    "path": "/assets/characters/bastian-keller-animated.glb",
+    "sha256": "11b1e6104307eb49db1713ec48af0d964cb609f52cd2eaadf48b667f26e34b86",
+    "fileSizeBytes": 22534112,
+    "triangleCount": 186270,
+    "boneCount": 52,
+    "animationCount": 168,
+    "statusInLiveManifest": "downloaded"
+  },
+  "proposedCharacterEntry": {
+    "id": "chr_bastian_keller_reconstructed",
+    "name": "bastian-keller-reconstructed",
+    "category": "characters",
+    "path": "/assets/derived/characters/bastian-keller/bastian-keller-lod0.glb",
+    "format": "glb",
+    "version": "2.0.0-draft",
+    "tags": [
+      "derived",
+      "reconstructed",
+      "bastian-keller",
+      "phase-02"
+    ],
+    "sha256": null,
+    "fileSizeBytes": null,
+    "dedupeKey": "roxthon:bastian-keller-reconstructed:2.0.0-draft",
+    "status": "planned",
+    "source": {
+      "kind": "local",
+      "provider": "ROXTHON Reconstruction Pipeline",
+      "originRef": "/assets/characters/bastian-keller-animated.glb",
+      "externalId": "chr_bastian_keller_animated",
+      "acquiredAt": null
+    },
+    "verification": {
+      "verifiedAt": null,
+      "verifiedBy": null,
+      "checks": {
+        "fileIntegrity": "pending",
+        "glbLoad": "pending",
+        "skeletonCompatibility": "pending",
+        "animationAvailability": "pending",
+        "textureReferences": "pending",
+        "sizeBudget": "pending",
+        "licenseRecord": "pending"
+      },
+      "notes": [
+        "Derived asset has not yet been built (Blender and gltf-transform unavailable in current container).",
+        "All sha256, fileSizeBytes, triangleCount, and boneCount fields remain null until actual export.",
+        "Inherit/verify attribution terms from original OpenGame asset before promoting to validated."
+      ]
+    },
+    "attribution": {
+      "licenseId": null,
+      "author": null,
+      "copyrightNotice": null,
+      "commercialUseAllowed": null,
+      "modificationsAllowed": null,
+      "attributionRequired": null,
+      "attributionText": null,
+      "licenseDocumentPath": null
+    },
+    "rosterSlot": 1,
+    "model": {
+      "primaryAssetPath": "/assets/derived/characters/bastian-keller/bastian-keller-lod0.glb",
+      "format": "glb",
+      "originalPreserved": true,
+      "compression": "none",
+      "triangleCount": null,
+      "meshCount": null,
+      "lods": [
+        {
+          "level": 1,
+          "path": "/assets/derived/characters/bastian-keller/bastian-keller-lod1.glb",
+          "triangleCount": null
+        },
+        {
+          "level": 2,
+          "path": "/assets/derived/characters/bastian-keller/bastian-keller-lod2.glb",
+          "triangleCount": null
+        }
+      ]
+    },
+    "skeleton": {
+      "profileId": "opengame_mixamo_52",
+      "rootBone": "mixamorig:Hips",
+      "boneCount": null,
+      "missingRequiredBones": [],
+      "bindPose": "unknown",
+      "hasSkinWeights": null
+    },
+    "materials": [
+      {
+        "name": "mat_bastian_skin",
+        "shaderType": "pbr",
+        "textureRefs": []
+      },
+      {
+        "name": "mat_bastian_hair",
+        "shaderType": "pbr",
+        "textureRefs": []
+      },
+      {
+        "name": "mat_bastian_navy_clothing",
+        "shaderType": "pbr",
+        "textureRefs": []
+      },
+      {
+        "name": "mat_bastian_red_cape",
+        "shaderType": "pbr",
+        "textureRefs": []
+      },
+      {
+        "name": "mat_bastian_gold_metal",
+        "shaderType": "pbr",
+        "textureRefs": []
+      },
+      {
+        "name": "mat_bastian_leather_boots",
+        "shaderType": "pbr",
+        "textureRefs": []
+      },
+      {
+        "name": "mat_bastian_white_trousers",
+        "shaderType": "pbr",
+        "textureRefs": []
+      }
+    ],
+    "variants": [],
+    "animationSetRef": []
+  },
+  "proposedReconstructionMeta": {
+    "targetHandDigitsPerHand": 5,
+    "targetCoreBoneCount": 52,
+    "targetAddedCapeBones": [
+      "cape_root",
+      "cape_chain_01",
+      "cape_chain_02",
+      "cape_chain_03",
+      "cape_L_01",
+      "cape_L_02",
+      "cape_R_01",
+      "cape_R_02"
+    ],
+    "targetAddedFacialBones": [
+      "Jaw",
+      "Eye_L",
+      "Eye_R",
+      "Eyelid_L",
+      "Eyelid_R"
+    ],
+    "targetShapeKeys": [
+      "blink_L",
+      "blink_R",
+      "mouth_open",
+      "angry",
+      "smirk",
+      "pain"
+    ],
+    "targetAnimationClipCount": 168,
+    "targetTangentsExported": true,
+    "lodTriangleTargets": {
+      "lod0": "45000-60000",
+      "lod1": "25000-30000",
+      "lod2": "12000-18000"
+    },
+    "textureBudgetWithMipmapsMB": 48,
+    "futureCompressionPlan": "ktx2-basisu",
+    "promotionGates": [
+      "Original GLB SHA-256 unchanged",
+      "52 core Mixamo bones preserved + cape_* bones present",
+      "168/168 animation clips preserved with 0 invalid targets",
+      "Ring3 weighted > 0 and Ring2 dominant > 0 on both hands",
+      "0 cross-finger bleed vertices (w > 0.08)",
+      "All 7 mat_bastian_* PBR materials present (or baked into mobile atlas on LOD1/LOD2)",
+      "TANGENT vertex attribute exported on all primitives",
+      "LOD0 > LOD1 > LOD2 triangle hierarchy within budgets",
+      "Chromium GLTFLoader parse passes with 0 errors and decoded textures",
+      "License/attribution verified (modificationsAllowed === true)"
+    ]
+  }
+}

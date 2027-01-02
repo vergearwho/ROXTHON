@@ -1,15 +1,15 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-01T07:35:47.326Z",
+  "generatedAt": "2027-01-01T22:15:37.829Z",
   "manifests": {
     "characters": {
       "path": "/assets/manifests/characters.manifest.json",
-      "entryCount": 10,
+      "entryCount": 9,
       "statusCounts": {
         "planned": 0,
         "approved": 0,
         "acquiring": 0,
-        "downloaded": 10,
+        "downloaded": 9,
         "validated": 0,
         "rejected": 0,
         "deprecated": 0
@@ -95,8 +95,8 @@
     }
   },
   "rosterSummary": {
-    "totalSlots": 10,
-    "assignedSlots": 10,
+    "totalSlots": 9,
+    "assignedSlots": 9,
     "unassignedSlots": 0
   },
   "idIndex": {
@@ -144,11 +144,6 @@
       "category": "characters",
       "path": "/assets/characters/soraya-bahrami-animated.glb",
       "status": "downloaded"
-    },
-    "chr_vahan_melkonyan_animated": {
-      "category": "characters",
-      "path": "/assets/characters/vahan-melkonyan-animated.glb",
-      "status": "downloaded"
     }
   },
   "checksumIndex": {
@@ -160,8 +155,7 @@
     "a6c38ff58251813d3c36441675d63c72e10ed06c8c7ab13eae551f23841abaf6": "chr_oddvar_grimkelsson_animated",
     "c67f8d759c02e3644f5eb070bb89768c00bc5c5fd09093adce5d1208756628c2": "chr_photini_makrides_animated",
     "1524cfb4540fcfd144e29a8bbd73c73d334e61b1d9930e009498d05163bc6a47": "chr_soraia_bento_animated",
-    "035834b2e3922c99abcfeb8a009e6545457f0669cba842412ffa68caf046b10b": "chr_soraya_bahrami_animated",
-    "7453670d6ac8ed0220c8abea8ce4f4b62f1fea3cadd8a12e7b179cec3d66d9dc": "chr_vahan_melkonyan_animated"
+    "035834b2e3922c99abcfeb8a009e6545457f0669cba842412ffa68caf046b10b": "chr_soraya_bahrami_animated"
   },
   "dedupeKeyIndex": {
     "opengame:bastian-keller-animated.glb:1.0.0": "chr_bastian_keller_animated",
@@ -172,13 +166,12 @@
     "opengame:oddvar-grimkelsson-animated.glb:1.0.0": "chr_oddvar_grimkelsson_animated",
     "opengame:photini-makrides-animated.glb:1.0.0": "chr_photini_makrides_animated",
     "opengame:soraia-bento-animated.glb:1.0.0": "chr_soraia_bento_animated",
-    "opengame:soraya-bahrami-animated.glb:1.0.0": "chr_soraya_bahrami_animated",
-    "opengame:vahan-melkonyan-animated.glb:1.0.0": "chr_vahan_melkonyan_animated"
+    "opengame:soraya-bahrami-animated.glb:1.0.0": "chr_soraya_bahrami_animated"
   },
   "sizeSummary": {
-    "totalBytes": 225463968,
+    "totalBytes": 200630464,
     "byCategoryBytes": {
-      "characters": 225463968,
+      "characters": 200630464,
       "animations": 0,
       "stages": 0,
       "textures": 0,

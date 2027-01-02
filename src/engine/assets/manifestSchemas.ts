@@ -1,7 +1,8 @@
 import { z } from 'zod';
 
 export const ASSET_SCHEMA_VERSION = 2 as const;
-export const CHARACTER_ROSTER_SLOT_COUNT = 10 as const;
+// Active playable roster size (restore to 10 when Vahan Melkonyan's original GLB is re-added).
+export const CHARACTER_ROSTER_SLOT_COUNT = 9 as const;
 
 export const ASSET_CATEGORIES = [
   'characters',

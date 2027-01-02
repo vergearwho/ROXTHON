@@ -13,8 +13,8 @@
       "const": "characters"
     },
     "rosterSlots": {
-      "minItems": 10,
-      "maxItems": 10,
+      "minItems": 9,
+      "maxItems": 9,
       "type": "array",
       "items": {
         "type": "object",
@@ -22,7 +22,7 @@
           "slot": {
             "type": "integer",
             "minimum": 1,
-            "maximum": 10
+            "maximum": 9
           },
           "status": {
             "type": "string",
@@ -412,7 +412,7 @@
           "rosterSlot": {
             "type": "integer",
             "minimum": 1,
-            "maximum": 10
+            "maximum": 9
           },
           "model": {
             "type": "object",

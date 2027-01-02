@@ -34,7 +34,7 @@ describe('asset manifests and schemas (v2)', () => {
       expect(parsed.schemaVersion).toBe(ASSET_SCHEMA_VERSION);
       expect(parsed.category).toBe(category);
       if (category === 'characters') {
-        expect(parsed.entries).toHaveLength(10);
+        expect(parsed.entries).toHaveLength(9);
       } else {
         expect(parsed.entries).toEqual([]);
       }
@@ -54,13 +54,13 @@ describe('asset manifests and schemas (v2)', () => {
     },
   );
 
-  it('registers all 10 character roster slots with original GLBs preserved', () => {
+  it('registers all 9 character roster slots with original GLBs preserved', () => {
     const raw: unknown = JSON.parse(
       fs.readFileSync(path.join(manifestDir, 'characters.manifest.json'), 'utf8'),
     );
     const parsed = parseAssetManifest('characters', raw);
 
-    expect(parsed.rosterSlots).toHaveLength(10);
+    expect(parsed.rosterSlots).toHaveLength(9);
     for (const [index, slot] of parsed.rosterSlots.entries()) {
       expect(slot.slot).toBe(index + 1);
       expect(slot.status).toBe('assigned');
@@ -93,13 +93,13 @@ describe('asset manifests and schemas (v2)', () => {
     );
     expect(index.schemaVersion).toBe(2);
     expect(index.rosterSummary).toEqual({
-      totalSlots: 10,
-      assignedSlots: 10,
+      totalSlots: 9,
+      assignedSlots: 9,
       unassignedSlots: 0,
     });
     expect(index.budgetPolicy.enforced).toBe(false);
-    expect(index.sizeSummary.totalBytes).toBe(225463968);
-    expect(Object.keys(index.idIndex)).toHaveLength(10);
+    expect(index.sizeSummary.totalBytes).toBe(200630464);
+    expect(Object.keys(index.idIndex)).toHaveLength(9);
   });
 
   it('rejects mismatched categories, unknown keys, and unverified validated entries', () => {

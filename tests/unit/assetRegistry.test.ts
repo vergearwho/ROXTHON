@@ -1,9 +1,10 @@
 import { describe, expect, it } from 'vitest';
-import type {
-  CharacterAssetEntry,
-  ManifestByCategory,
-  SkeletonProfilesFile,
-  TextureAssetEntry,
+import {
+  CHARACTER_ROSTER_SLOT_COUNT,
+  type CharacterAssetEntry,
+  type ManifestByCategory,
+  type SkeletonProfilesFile,
+  type TextureAssetEntry,
 } from '@/engine/assets/manifestSchemas.ts';
 import {
   buildRegistryIndex,
@@ -22,7 +23,7 @@ function createEmptyManifests(): ManifestByCategory {
     characters: {
       schemaVersion: 2,
       category: 'characters',
-      rosterSlots: Array.from({ length: 10 }, (_, idx) => ({
+      rosterSlots: Array.from({ length: CHARACTER_ROSTER_SLOT_COUNT }, (_, idx) => ({
         slot: idx + 1,
         status: 'unassigned' as const,
         characterId: null,
